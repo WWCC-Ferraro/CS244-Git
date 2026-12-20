@@ -345,3 +345,18 @@ Github).
 ```bash
 # TODO: Push branch to github to sync your changes
 ```
+
+## Using an AI assistant
+
+`AGENTS.md` in this repository tells AI coding assistants how this course wants
+them to help. Ask freely about commands, flags and syntax. For configuration,
+tests and pipelines, the assistant asks you to make each decision and explain
+it, because those decisions are what this course teaches. `AGENTS.md` is in
+the open, so read it too.
+
+AI code suggestions are switched off for this homework (`.vscode/settings.json`
+and the Codespace's settings): Copilot's inline completions, its next-edit
+suggestions, and agent mode. **Never turn them back on in this course**, in
+this repository or any other. They fill in a configuration before you have
+decided what it should be, and I may ask you to explain any choice in your
+setup. Chat is on, and it follows `AGENTS.md`.

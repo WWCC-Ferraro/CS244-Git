@@ -1,0 +1,28 @@
+{
+  // AI code suggestions are off in this course: see .vscode/settings.json.
+  "name": "CS 244 · Introduction to Dev Ops",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:24",
+  "customizations": {
+    "vscode": {
+      "extensions": [],
+      "settings": {
+        "github.copilot.enable": {
+          "*": false,
+          "javascript": false,
+          "javascriptreact": false,
+          "typescript": false,
+          "typescriptreact": false,
+          "json": false,
+          "jsonc": false,
+          "yaml": false,
+          "markdown": false
+        },
+        "github.copilot.nextEditSuggestions.enabled": false,
+        "editor.inlineSuggest.enabled": false,
+        "chat.useAgentsMdFile": true,
+        "chat.agent.enabled": false
+      }
+    }
+  },
+  "postCreateCommand": "git --version"
+}
